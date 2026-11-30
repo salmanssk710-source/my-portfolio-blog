@@ -1,19 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://theuntoldlife.vercel.app/</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/index.html</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/blog.html</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/blog1.html</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/diwali.html</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/about.html</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/contact.html</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/privacy-policy.html</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/sitemap.html</loc></url>
-  <url><loc>https://theuntoldlife.vercel.app/sitemap.html</loc></url>
-    <url>
-    <loc>https://theuntoldlife.vercel.app/7-din-me-website.html</loc>
-    <lastmod>2026-05-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+
+  <url><loc>https://theuntoldlife.vercel.app/</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/index.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/about.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/contact.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/privacy-policy.html</loc><lastmod>2026-05-13</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/sitemap.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+
+  <!-- BLOGS -->
+  <url><loc>https://theuntoldlife.vercel.app/blog.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/blog1.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/blog2.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/blog3.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/blog4.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/blog5.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/blog8.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <!-- STORIES -->
+  <url><loc>https://theuntoldlife.vercel.app/maa.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/pardesi.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/paisa.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/pita-ka-pyar.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/zindagi.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/dosti.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/ek-tarfa-pyar.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/one-sided-love.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/diwali.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- SERVICES / DEMO -->
+  <url><loc>https://theuntoldlife.vercel.app/7-din-me-website.html</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/cafe-demo.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://theuntoldlife.vercel.app/cafe-pro.html</loc><lastmod>2026-05-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- CLIENT PROJECTS -->
+  <url><loc>https://stylo-nashikhtml.vercel.app/</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ts-brand02.vercel.app/</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
 </urlset>
